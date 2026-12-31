@@ -1,0 +1,8 @@
+document.getElementById("contact-form").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var name = document.getElementById("c-name").value;
+  var email = document.getElementById("c-email").value;
+  var msg = document.getElementById("c-msg").value;
+  var to = "your-email@example.com"; /* replace with your email */
+  window.location.href = "mailto:" + to + "?subject=" + encodeURIComponent("Portfolio enquiry from " + name) + "&body=" + encodeURIComponent(msg + "\n\n" + name + " (" + email + ")");
+});
